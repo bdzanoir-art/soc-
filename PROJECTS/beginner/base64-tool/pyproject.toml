@@ -31,7 +31,7 @@ classifiers = [
 ]
 dependencies = [
     "typer>=0.21.1,<0.22.0",
-    "rich>=14.3.2,<15.0.0",
+    "rich>=14.3.2,<16.0.0",
 ]
 
 [project.optional-dependencies]
