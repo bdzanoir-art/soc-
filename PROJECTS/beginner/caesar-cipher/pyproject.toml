@@ -5,7 +5,7 @@ description = "CLI tool that shifts characters by a specified number (the key) t
 requires-python = ">=3.12"
 dependencies = [
     "typer>=0.20.0,<0.21.0",
-    "rich>=14.2.0,<15.0.0",
+    "rich>=14.2.0,<16.0.0",
 ]
 
 [project.optional-dependencies]
