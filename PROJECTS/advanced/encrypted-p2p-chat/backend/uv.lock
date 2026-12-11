@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.13"
 
 [[package]]
@@ -827,11 +827,11 @@ wheels = [
 
 [[package]]
 name = "liboqs-python"
-version = "0.16.0.1"
+version = "0.16.0.2"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/08/27/667848b8e6e97903f284a6c1725bf82aead7cc175def0319690b7526855b/liboqs_python-0.16.0.1.tar.gz", hash = "sha256:8e7f8c9a5fd3d3a65133238c07a0c465737a48591567ed175f1f75ee40508072", size = 78668, upload-time = "2026-09-23T17:04:01.863Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b2/a3/74ca4fa326657c4f60ddffe26489f5c9ddb197706537d6facbe7853cd25c/liboqs_python-0.16.0.2.tar.gz", hash = "sha256:7ab4dee5f84536417a8d0ff0c37238ef440ce22cd8f62d3236370320894c92e7", size = 81988, upload-time = "2026-10-28T17:24:33.632Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/41/aa/8b185048aaa7939e6f6272f111864091907f4f4bca6899b4fea37c88fb82/liboqs_python-0.16.0.1-py3-none-any.whl", hash = "sha256:4791212549d88094659580d9f89a31af8b2bab9adc40b0a44ccaf570279f1d18", size = 20744, upload-time = "2026-09-23T17:04:00.477Z" },
+    { url = "https://files.pythonhosted.org/packages/f3/6f/5376e65bec5a2f58384ab3cba5af8e2fa89a048701de97858e636ca6ecbf/liboqs_python-0.16.0.2-py3-none-any.whl", hash = "sha256:8e80da56cd409600a8366c5cf5099acd08eea4c031e4af225b63ba0c53433d76", size = 21258, upload-time = "2026-10-28T17:24:31.941Z" },
 ]
 
 [[package]]
