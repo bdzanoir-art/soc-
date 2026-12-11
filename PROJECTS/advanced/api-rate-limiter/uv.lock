@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.14"
 
 [[package]]
@@ -849,14 +849,14 @@ wheels = [
 
 [[package]]
 name = "pylint-per-file-ignores"
-version = "3.2.0"
+version = "4.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pylint" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/64/b2/cf916c3c8127282f60927a3fd382ef8e477e6ef090b3d1f1fedd62bff916/pylint_per_file_ignores-3.2.0.tar.gz", hash = "sha256:5eb30b2b64c49ca616b8940346b8b5b4973eeaa15700840c8b81a4b8ba565a02", size = 63854, upload-time = "2025-11-25T14:13:14.577Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/60/2b/b55895658f31982f39735cdb1633b6b72783e43dce6b7af5119d279d014a/pylint_per_file_ignores-4.0.0.tar.gz", hash = "sha256:0b685cc095c4a9cc37831c23d67c88fdd870c1c7df080c32f93cd5d8cc239cde", size = 94695, upload-time = "2026-09-28T09:41:02.666Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cb/6a/09cbda0032e1040eea8c7daec3994e6d32b3edc26a81d226fd643537886b/pylint_per_file_ignores-3.2.0-py3-none-any.whl", hash = "sha256:8b995b7486f6652f942cf5721e24c29b72735fa911b6d22b65b2f87bad323590", size = 5576, upload-time = "2025-11-25T14:13:13.208Z" },
+    { url = "https://files.pythonhosted.org/packages/fb/33/d8204dc7048e1f8f7b836a54f734dbd01c28fd955c7b8f8a524878f5d642/pylint_per_file_ignores-4.0.0-py3-none-any.whl", hash = "sha256:e6dd0b1645632986b8481f6e7a1878cdd232de02ee6ce51059b2db6ab8c50955", size = 6001, upload-time = "2026-09-28T09:41:01.319Z" },
 ]
 
 [[package]]
